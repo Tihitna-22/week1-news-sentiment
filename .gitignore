@@ -58,3 +58,9 @@ Thumbs.db
 *.model
 *.h5
 
+#Data files
+data/
+CHANGELOG.md
+DATASET_OVERVIEW.md
+TASK1_GUIDE.md
+QUICK_START.md
